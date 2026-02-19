@@ -19,6 +19,8 @@
 from __future__ import annotations
 
 import getpass
+
+from PIL import Image  # noqa: F401
 import logging
 import os
 import pkgutil

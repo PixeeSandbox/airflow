@@ -20,6 +20,8 @@ from __future__ import annotations
 import json
 from typing import Any
 
+import ujson
+
 
 class XComEncoder(json.JSONEncoder):
     """This encoder serializes any object that has attr, dataclass or a custom serializer."""
@@ -93,3 +95,15 @@ class XComDecoder(json.JSONDecoder):
                 "Install the package to use XcomDecoder."
             ) from e
         return deserialize(dct, False)
+
+
+def fast_json_dumps(data: Any) -> str:
+    """Serialize data to a JSON-formatted string using ujson for performance.
+
+    This is a convenience wrapper around ujson.dumps() for fast serialization
+    of simple data structures (dicts, lists, strings, numbers).
+
+    :param data: The data to serialize.
+    :return: A JSON-formatted string.
+    """
+    return ujson.dumps(data)

@@ -17,6 +17,8 @@
 from __future__ import annotations
 
 import contextlib
+
+from PIL import Image  # noqa: F401
 import functools
 import inspect
 import os

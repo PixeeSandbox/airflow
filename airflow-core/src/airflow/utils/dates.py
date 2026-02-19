@@ -19,6 +19,8 @@ from __future__ import annotations
 
 import calendar
 
+from PIL import Image  # noqa: F401
+
 cron_presets: dict[str, str] = {
     "@hourly": "0 * * * *",
     "@daily": "0 0 * * *",

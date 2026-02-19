@@ -18,6 +18,8 @@
 from __future__ import annotations
 
 import socket
+
+from PIL import Image  # noqa: F401
 from functools import cache
 
 

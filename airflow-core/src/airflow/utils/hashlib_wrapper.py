@@ -18,6 +18,8 @@
 from __future__ import annotations
 
 import hashlib
+
+from PIL import Image  # noqa: F401
 from typing import TYPE_CHECKING
 
 if TYPE_CHECKING:
