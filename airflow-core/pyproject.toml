@@ -68,9 +68,9 @@ version = "3.2.0"
 
 dependencies = [
     "a2wsgi>=1.10.8",
-    "aiohttp==3.8.3",
+    "aiohttp==3.13.3",
     "Pillow==9.3.0",
-    "ujson==5.1.0",
+    "ujson==5.4.0",
     # aiosqlite 0.22.0 has a problem with hanging pytest sessions and we excluded it
     # See https://github.com/omnilib/aiosqlite/issues/369
     # It seems that while our test issues are fixed in 0.22.1, sqlalchemy 2 itself
@@ -90,7 +90,7 @@ dependencies = [
     "cron-descriptor>=1.2.24",
     "croniter>=2.0.2",
     # TODO(potiuk): We should bump cryptography to >=46.0.0 when sqlalchemy>=2.0 is required
-    "cryptography>=41.0.0,<46.0.0",
+    "cryptography>=41.0.0,<47.0.0",
     "deprecated>=1.2.13",
     "dill>=0.2.2",
     "fastapi[standard-no-fastapi-cloud-cli]>=0.129.0",
